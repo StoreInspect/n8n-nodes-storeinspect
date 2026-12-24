@@ -1,12 +1,14 @@
 # @storeinspect/n8n-nodes-storeinspect
 
-This is the official [n8n](https://n8n.io/) community node for [StoreInspect](https://storeinspect.com). It lets n8n workflows search and enrich Shopify stores, find decision-maker contacts, and reveal verified contact details.
+This is the official [n8n](https://n8n.io/) community node for [StoreInspect](https://storeinspect.com). It lets n8n workflows search and enrich Shopify stores, find decision-maker contacts, and reveal contact details.
 
 ## Installation
 
-Install `@storeinspect/n8n-nodes-storeinspect` from **Settings > Community Nodes** in a self-hosted n8n instance. Once the package is verified, it can also be installed from the n8n nodes panel.
+StoreInspect is a verified community node. In n8n Cloud or a self-hosted instance, search for **StoreInspect** in the nodes panel.
 
-See n8n's [community-node installation guide](https://docs.n8n.io/integrations/community-nodes/installation/) for details.
+In an older self-hosted release, open **Settings > Community Nodes** and install `@storeinspect/n8n-nodes-storeinspect`.
+
+See n8n's [community-node installation guide](https://docs.n8n.io/integrations/community-nodes/installation-and-management) for details.
 
 ## Operations
 
@@ -19,7 +21,7 @@ See n8n's [community-node installation guide](https://docs.n8n.io/integrations/c
 ### Contact
 
 - **Search**: Find decision-maker contact previews using person and company filters.
-- **Reveal**: Reveal verified contact details for up to 10 contact IDs. This operation spends StoreInspect contact credits.
+- **Reveal**: Reveal contact details for up to 10 contact IDs. This operation spends StoreInspect contact credits.
 
 ### Usage
 
@@ -37,7 +39,7 @@ StoreInspect API access requires an active paid plan. n8n encrypts credentials a
 ## Usage notes
 
 - Store and contact searches require at least one meaningful filter. This protects API capacity and prevents accidental broad searches.
-- Contact search results are previews. Use **Reveal Contacts** only when verified details are needed.
+- Contact search results are previews. Use **Reveal** when you need the email address, phone number, or LinkedIn URL.
 - Set a stable idempotency key on reveal operations that may be retried. Reusing the same key prevents duplicate credit spending for the same request.
 - Search pagination uses StoreInspect cursors and can return either a fixed limit or all matching results.
 
